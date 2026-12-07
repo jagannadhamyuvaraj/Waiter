@@ -1,0 +1,8 @@
+name: ARC EKS Test
+on: workflow_dispatch
+
+jobs:
+  test-eks-runner:
+    runs-on: arc-runner-set
+    steps:
+      - run: echo "Running on Amazon EKS!" && uname -a
